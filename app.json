@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "notely",
+    "slug": "notely",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/darkicon.png",
+    "scheme": "notely",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "icon": {
+        "light": "./assets/images/lighticon.png",
+        "dark": "./assets/images/darkicon.png",
+        "tinted": "./assets/images/darkicon.png"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#06080F",
+        "foregroundImage": "./assets/images/darkicon.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/lighticon.png",
+          "imageWidth": 220,
+          "resizeMode": "contain",
+          "backgroundColor": "#F3EDE3",
+          "dark": {
+            "image": "./assets/images/darkicon.png",
+            "backgroundColor": "#06080F"
+          }
+        }
+      ],
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
